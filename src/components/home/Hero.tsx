@@ -26,7 +26,7 @@ export function Hero() {
                     从工程实践到 AI 探索
                 </h1>
                 <p className="mt-5 max-w-xl text-lg leading-relaxed text-gray-500 dark:text-gray-400">
-                    15 年工程经验 · AI Agent 深度实践 · BestBlogs 万人订阅
+                    15 年工程经验 · AI Agent 深度实践 · BestBlogs 已有 23,000 位用户
                 </p>
 
                 {/* 核心技能标签 — 减小间距避免 Workflow 孤行 */}

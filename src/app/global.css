@@ -130,6 +130,14 @@
 
 /* Post styles */
 
+.prose .source-directory {
+    overflow-x: auto;
+}
+
+.prose .source-directory table {
+    min-width: 40rem;
+}
+
 .prose blockquote {
     @apply relative my-8 bg-gray-50 dark:bg-gray-900 rounded-xl p-6 text-lg text-gray-700 dark:text-gray-300 font-normal;
     text-indent: 0;

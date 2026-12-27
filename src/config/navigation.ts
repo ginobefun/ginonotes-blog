@@ -12,7 +12,7 @@ import {
   FaTwitter,
   FaRobot,
   FaWeixin,
-  FaFeather,
+  FaBookOpen,
 } from 'react-icons/fa'
 import { allPosts } from 'contentlayer2/generated'
 import { createCategoryRoute } from '@/lib/routes'
@@ -61,9 +61,8 @@ export const navigation: NavigationConfig = {
   ],
   projects: [
     { href: 'https://bestblogs.dev', label: 'BestBlogs.dev', icon: FaCode },
-    { href: 'https://wenrun.ai', label: 'WenRun.ai', icon: FaFeather },
+    { href: 'https://dujian.net/', label: '读见网', icon: FaBookOpen },
     { href: 'https://xgo.ing', label: 'XGo.ing', icon: FaRobot },
-    { href: 'https://tiky.ai', label: 'Tiky.ai', icon: FaLightbulb },
   ],
   online: [
     { href: 'https://github.com/ginobefun', label: 'GitHub', icon: FaGithub },

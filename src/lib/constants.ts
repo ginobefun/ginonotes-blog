@@ -3,7 +3,7 @@ export const WEBSITE_HOST_URL =
 
 export const WEBSITE_NAME = 'Gino Notes'
 export const WEBSITE_DESCRIPTION =
-  '记录学习和思考的内容，分享技术、人工智能、产品设计和生活随想。'
+  'Gino 的个人博客，分享工程实践、阅读笔记，以及构建 BestBlogs 和读见网的经历。'
 
 export const WEBSITE_AUTHOR = 'Gino'
 export const WEBSITE_TWITTER = '@hongming731'
