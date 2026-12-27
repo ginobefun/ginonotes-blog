@@ -10,7 +10,7 @@ import { Breadcrumb } from '@/components/navigation/Breadcrumb'
 
 const meta = {
     title: '关于我 - Just be funny',
-    description: '开发工程师，AI 爱好者，篮球迷，终身学习者。每周发送 AI 精选文章，欢迎订阅！',
+    description: '我是 Gino，开发工程师，也是 BestBlogs 和读见网的作者。在这里记录做阅读产品的经历。',
     url: `${WEBSITE_HOST_URL}/about`,
 }
 
@@ -117,12 +117,15 @@ export default function About() {
                         业余时间喜欢折腾一些有趣的事情。
                     </p>
                     <p className="mt-4 text-lg leading-8 text-gray-600 dark:text-gray-400">
-                        目前在运营
+                        我做的
                         <a href="https://bestblogs.dev" target="_blank" rel="noopener noreferrer" className="px-1 text-blue-500 hover:text-blue-600">
-                            bestblogs.dev
+                            BestBlogs
                         </a>
-                        ，每周精选高质量的 AI 文章，已有超过 8000 位订阅者。通过 BestBlogs，我希望帮助更多人跟上 AI 的发展节奏，
-                        同时也在思考如何将 AI Agent 能力融入产品中，让信息筛选和推荐变得更智能。
+                        已有 23,000 位用户。你可以关注喜欢的来源，每天读一份按自己兴趣整理的早报。在
+                        <a href="https://dujian.net/" target="_blank" rel="noopener noreferrer" className="px-1 text-blue-500 hover:text-blue-600">
+                            读见网
+                        </a>
+                        ，你可以订阅公开专栏，也可以用 Pro 围绕自己想跟进的问题创建私人专栏。
                     </p>
                 </div>
 
@@ -208,22 +211,18 @@ export default function About() {
                 <div className="mt-16">
                     <div className="rounded-2xl bg-blue-50 p-6 dark:bg-blue-900/20">
                         <h3 className="text-lg font-semibold text-blue-900 dark:text-blue-100">
-                            📬 订阅 BestBlogs AI 周刊
+                            📬 订阅 BestBlogs 精选周刊
                         </h3>
                         <p className="mt-2 text-blue-800 dark:text-blue-200">
-                            每周精选高质量的 AI 文章，覆盖 AI Agent、大模型、AI 应用等领域。已有超过 8000 位读者订阅。
-                        </p>
-                        <p className="mt-2 text-blue-800 dark:text-blue-200">
-                            接下来我计划为 BestBlogs 引入 AI Agent 能力，让它能更智能地理解你的阅读偏好，提供个性化的文章推荐。
-                            如果你对这个方向感兴趣，欢迎订阅并与我交流想法！
+                            每周五，周刊都会推荐值得花时间的文章、播客和视频。你可以先翻翻往期，再决定是否订阅。
                         </p>
                         <a
-                            href="https://www.bestblogs.dev/#subscribe"
+                            href="https://www.bestblogs.dev/explore/newsletter"
                             target="_blank"
                             rel="noopener noreferrer"
                             className="mt-4 inline-flex items-center rounded-lg bg-blue-600 px-4 py-2 text-sm font-semibold text-white transition-colors hover:bg-blue-700"
                         >
-                            立即订阅
+                            阅读精选周刊
                         </a>
                     </div>
                 </div>

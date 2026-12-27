@@ -1,9 +1,9 @@
 import { Metadata } from 'next'
-import { WEBSITE_HOST_URL } from './constants'
+import { WEBSITE_DESCRIPTION, WEBSITE_HOST_URL } from './constants'
 
 const meta = {
   title: 'Gino Notes',
-  description: '15 年工程经验，专注 AI Agent、AI Coding 与产品构建的技术博客。',
+  description: WEBSITE_DESCRIPTION,
   image: `${WEBSITE_HOST_URL}/logo.jpg`,
   author: 'Gino Zhang',
 }
